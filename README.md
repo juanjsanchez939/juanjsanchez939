@@ -5,7 +5,7 @@
 
 <!-- Typing SVG animado -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=700&height=60&lines=%F0%9F%91%8B+Hola%2C+bienvenido+a+mi+perfil;💻+Full+Stack+Developer;🚀+Apasionado+por+la+tecnolog%C3%ADa;🎯+Siempre+aprendiendo+algo+nuevo" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=700&height=60&lines=Full+Stack+Developer;Tech+Enthusiast;Problem+Solver" alt="Typing SVG"/>
 </div>
 
 <!-- Stats rápidos con badges animados -->
