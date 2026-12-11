@@ -140,25 +140,10 @@ interests: [Web Development, AI, DevOps, Open Source]
   </tr>
 </table>
 
-<!-- Streak y Activity -->
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com?user=juanjsanchez939&theme=radical&hide_border=true&background=0D1117&stroke=6366F1&ring=6366F1&fire=FF6B6B&currStreakNum=6366F1&currStreakLabel=6366F1" alt="GitHub Streak" width="100%"/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=juanjsanchez939&theme=radical&bg_color=0D1117&color=6366F1&line=6366F1&point=FF6B6B&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
-    </td>
-  </tr>
-</table>
-
-<!-- Trofeos -->
-<h3>🏆 Trofeos de GitHub</h3>
-<img src="https://github-profile-trophy.vercel.app/?username=juanjsanchez939&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="Trophies" width="100%"/>
-
-<!-- Contribution Graph -->
-<h3>📈 Contribuciones</h3>
-<img src="https://github-readme-stats-rho.vercel.app/api?username=juanjsanchez939&show_icons=true&hide=contribs,prs&theme=radical&hide_border=true&bg_color=0D1117&icon_color=6366F1&title_color=6366F1&text_color=ffffff" alt="Contributions" width="100%"/>
+<!-- Streak -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=juanjsanchez939&theme=radical&hide_border=true&background=0D1117&stroke=6366F1&ring=6366F1&fire=FF6B6B&currStreakNum=6366F1&currStreakLabel=6366F1" alt="GitHub Streak"/>
+</div>
 
 </div>
 
@@ -178,16 +163,6 @@ interests: [Web Development, AI, DevOps, Open Source]
     </td>
   </tr>
 </table>
-
-</div>
-
----
-
-## 📈 Métricas de GitHub
-
-<div align="center">
-
-![Metrics](https://metrics.lecoq.io/juanjsanchez939?template=classic&base.header=0&base.activity=0&base.community=0&base.repositories=0&config.timezone=America%2FArgentina%2FBuenos_Aires)
 
 </div>
 
